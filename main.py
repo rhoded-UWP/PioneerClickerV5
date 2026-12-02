@@ -12,7 +12,7 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 pygame.init()                                  # Start PyGame so we can use it
 screen = pygame.display.set_mode((600, 700))   # Create a 600 by 700 pixel window
-pygame.display.set_caption("Pioneer Clicker")  # Text shown in the window's title bar
+pygame.display.set_caption("Not Cookie Clicker")  # Text shown in the window's title bar
 clock = pygame.time.Clock()                    # Controls how fast the loop runs
 
 # === MAIN GAME LOOP ===
